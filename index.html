@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policy AI per Riviste Scientifiche | Guida Comparativa 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #FDFBF7;
+            --color-bg-alt: #F5F1E8;
+            --color-text: #1A1A1A;
+            --color-text-muted: #6B6B6B;
+            --color-primary: #2563EB;
+            --color-primary-dark: #1D4ED8;
+            --color-accent: #DC2626;
+            --color-success: #059669;
+            --color-warning: #D97706;
+            --color-border: #E5E1D8;
+            --font-display: 'Fraunces', Georgia, serif;
+            --font-body: 'DM Sans', -apple-system, sans-serif;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 12px 40px rgba(0,0,0,0.12);
+            --radius-sm: 6px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1E3A5F 0%, #0F172A 100%);
+            color: white;
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 60px 40px 80px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            animation: fadeInDown 0.6s ease-out;
+        }
+
+        .header-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #34D399;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.2); }
+        }
+
+        h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            animation: fadeInUp 0.6s ease-out 0.1s both;
+        }
+
+        .header-subtitle {
+            font-size: 1.25rem;
+            opacity: 0.85;
+            max-width: 600px;
+            animation: fadeInUp 0.6s ease-out 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            border-bottom: 1px solid var(--color-border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            height: 64px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-link {
+            padding: 10px 18px;
+            text-decoration: none;
+            color: var(--color-text-muted);
+            font-weight: 500;
+            font-size: 14px;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s ease;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--color-primary);
+            background: rgba(37, 99, 235, 0.08);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 60px;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .section-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .section-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            font-weight: 600;
+        }
+
+        /* Stats Cards */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--color-text-muted);
+            font-weight: 500;
+        }
+
+        /* Key Points */
+        .key-points {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .key-point {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .key-point::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--color-primary);
+        }
+
+        .key-point:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(4px);
+        }
+
+        .key-point h3 {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .key-point h3 .icon {
+            width: 28px;
+            height: 28px;
+            background: rgba(37, 99, 235, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .key-point p {
+            color: var(--color-text-muted);
+            font-size: 15px;
+        }
+
+        /* Filter Bar */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding: 20px;
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            border: 1px solid var(--color-border);
+            background: white;
+            border-radius: 100px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: var(--font-body);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--color-primary);
+            color: var(--color-primary);
+        }
+
+        .filter-btn.active {
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+            color: white;
+        }
+
+        /* Synthetic Table */
+        .table-container {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        thead {
+            background: linear-gradient(135deg, #1E3A5F 0%, #0F172A 100%);
+            color: white;
+        }
+
+        th {
+            padding: 16px 20px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: background 0.2s;
+            position: relative;
+        }
+
+        th:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        th.sortable::after {
+            content: '↕';
+            margin-left: 8px;
+            opacity: 0.5;
+        }
+
+        th.sort-asc::after {
+            content: '↑';
+            opacity: 1;
+        }
+
+        th.sort-desc::after {
+            content: '↓';
+            opacity: 1;
+        }
+
+        td {
+            padding: 16px 20px;
+            border-bottom: 1px solid var(--color-border);
+            vertical-align: middle;
+        }
+
+        tbody tr {
+            transition: background 0.2s;
+        }
+
+        tbody tr:hover {
+            background: var(--color-bg-alt);
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .publisher-name {
+            font-weight: 600;
+            color: var(--color-text);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .publisher-logo {
+            width: 32px;
+            height: 32px;
+            background: var(--color-bg-alt);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 12px;
+            color: var(--color-primary);
+        }
+
+        /* Status Badges */
+        .status {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .status-yes {
+            background: rgba(5, 150, 105, 0.1);
+            color: var(--color-success);
+        }
+
+        .status-no {
+            background: rgba(220, 38, 38, 0.1);
+            color: var(--color-accent);
+        }
+
+        .status-partial {
+            background: rgba(217, 119, 6, 0.1);
+            color: var(--color-warning);
+        }
+
+        .status-na {
+            background: var(--color-bg-alt);
+            color: var(--color-text-muted);
+            font-size: 11px;
+        }
+
+        .cell-text {
+            font-size: 13px;
+            color: var(--color-text-muted);
+            max-width: 200px;
+        }
+
+        .policy-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 13px;
+            padding: 8px 14px;
+            background: rgba(37, 99, 235, 0.08);
+            border-radius: var(--radius-sm);
+            transition: all 0.2s ease;
+        }
+
+        .policy-link:hover {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        .policy-link svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        /* Publisher Cards */
+        .publisher-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 24px;
+        }
+
+        .publisher-card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .publisher-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #1E3A5F 0%, #2D4A6F 100%);
+            color: white;
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .card-title {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .card-badges {
+            display: flex;
+            gap: 8px;
+        }
+
+        .card-badge {
+            padding: 4px 10px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 100px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .card-body {
+            padding: 24px;
+        }
+
+        .card-section {
+            margin-bottom: 20px;
+        }
+
+        .card-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .card-section-title {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--color-text-muted);
+            margin-bottom: 8px;
+        }
+
+        .card-section-content {
+            font-size: 14px;
+            color: var(--color-text);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .card-stat {
+            text-align: center;
+            padding: 16px;
+            background: var(--color-bg-alt);
+            border-radius: var(--radius-sm);
+        }
+
+        .card-stat-icon {
+            font-size: 24px;
+            margin-bottom: 4px;
+        }
+
+        .card-stat-label {
+            font-size: 11px;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+        }
+
+        .card-footer {
+            padding: 16px 24px;
+            background: var(--color-bg-alt);
+            border-top: 1px solid var(--color-border);
+        }
+
+        .card-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: gap 0.2s;
+        }
+
+        .card-link:hover {
+            gap: 12px;
+        }
+
+        /* Disclaimer Section */
+        .disclaimer-cards {
+            display: grid;
+            gap: 20px;
+        }
+
+        .disclaimer-card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        .disclaimer-header {
+            padding: 20px 24px;
+            background: var(--color-bg-alt);
+            border-bottom: 1px solid var(--color-border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .disclaimer-publisher {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .disclaimer-body {
+            padding: 24px;
+        }
+
+        .disclaimer-text {
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.8;
+            background: var(--color-bg);
+            padding: 20px;
+            border-radius: var(--radius-sm);
+            border-left: 4px solid var(--color-primary);
+            position: relative;
+        }
+
+        .copy-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            padding: 8px 16px;
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: var(--font-body);
+        }
+
+        .copy-btn:hover {
+            background: var(--color-primary-dark);
+        }
+
+        .copy-btn.copied {
+            background: var(--color-success);
+        }
+
+        /* Science AAAS Detail */
+        .science-table {
+            margin-top: 20px;
+        }
+
+        .science-table table {
+            font-size: 13px;
+        }
+
+        .science-table th {
+            background: #374151;
+            padding: 12px 16px;
+        }
+
+        .science-table td {
+            padding: 12px 16px;
+        }
+
+        .allowed-yes {
+            color: var(--color-success);
+            font-weight: 600;
+        }
+
+        .allowed-no {
+            color: var(--color-accent);
+            font-weight: 600;
+        }
+
+        .allowed-cond {
+            color: var(--color-warning);
+            font-weight: 600;
+        }
+
+        /* Links Section */
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px;
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            text-decoration: none;
+            color: var(--color-text);
+            transition: all 0.2s ease;
+        }
+
+        .link-card:hover {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-md);
+            transform: translateX(4px);
+        }
+
+        .link-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--color-bg-alt);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--color-primary);
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .link-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .link-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .link-url {
+            font-size: 12px;
+            color: var(--color-text-muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .link-arrow {
+            color: var(--color-primary);
+            transition: transform 0.2s;
+        }
+
+        .link-card:hover .link-arrow {
+            transform: translateX(4px);
+        }
+
+        /* Footer */
+        footer {
+            background: #0F172A;
+            color: white;
+            padding: 60px 40px;
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-text {
+            opacity: 0.7;
+            font-size: 14px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.7;
+            font-size: 14px;
+            transition: opacity 0.2s;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        /* Legend */
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 16px 20px;
+            background: var(--color-bg-alt);
+            border-radius: var(--radius-md);
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                padding: 40px 20px 60px;
+            }
+
+            .nav-content {
+                padding: 0 20px;
+                height: auto;
+                padding: 16px 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            .filter-bar {
+                justify-content: center;
+            }
+
+            .publisher-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* View Toggle */
+        .view-toggle {
+            display: flex;
+            gap: 8px;
+            margin-left: auto;
+        }
+
+        .view-btn {
+            padding: 10px;
+            border: 1px solid var(--color-border);
+            background: white;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .view-btn:hover, .view-btn.active {
+            background: var(--color-primary);
+            border-color: var(--color-primary);
+            color: white;
+        }
+
+        .view-btn svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* Scroll indicator */
+        .scroll-indicator {
+            text-align: center;
+            padding: 12px;
+            color: var(--color-text-muted);
+            font-size: 13px;
+            display: none;
+        }
+
+        @media (max-width: 1200px) {
+            .scroll-indicator {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="header-badge">
+                <span>Aggiornato Gennaio 2026</span>
+            </div>
+            <h1>Policy AI per Riviste Scientifiche</h1>
+            <p class="header-subtitle">Guida comparativa completa alle policy sull'uso dell'Intelligenza Artificiale generativa per i 12 principali editori scientifici internazionali.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-content">
+            <div class="nav-links">
+                <a href="#overview" class="nav-link active">Overview</a>
+                <a href="#tabella" class="nav-link">Tabella Sinottica</a>
+                <a href="#editori" class="nav-link">Schede Editori</a>
+                <a href="#disclaimer" class="nav-link">Disclaimer</a>
+                <a href="#science" class="nav-link">Focus Science</a>
+                <a href="#links" class="nav-link">Link Utili</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Overview Section -->
+        <section id="overview">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Editori Analizzati</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">0</div>
+                    <div class="stat-label">Permettono AI come Autore</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">Richiedono Disclosure</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">Vietano Immagini AI</div>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <h2>Principi Universali</h2>
+            </div>
+
+            <div class="key-points">
+                <div class="key-point">
+                    <h3><span class="icon">🚫</span> Divieto di Authorship AI</h3>
+                    <p>Gli strumenti di AI generativa (LLM, ChatGPT, etc.) non possono essere elencati come autori o co-autori. I modelli AI non possono assumere responsabilità legale né approvare manoscritti finali.</p>
+                </div>
+                <div class="key-point">
+                    <h3><span class="icon">👤</span> Responsabilità Umana</h3>
+                    <p>Gli autori umani mantengono piena responsabilità per tutto il contenuto, incluse le porzioni generate o assistite da AI. Il principio "human-in-the-loop" è non negoziabile.</p>
+                </div>
+                <div class="key-point">
+                    <h3><span class="icon">📝</span> Trasparenza e Disclosure</h3>
+                    <p>L'uso significativo di AI deve essere dichiarato. I requisiti specifici (dove, come, cosa) variano tra editori ma la trasparenza è universalmente richiesta.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabella Sinottica -->
+        <section id="tabella">
+            <div class="section-header">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                </div>
+                <h2>Tabella Sinottica</h2>
+            </div>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <span class="status status-yes">✓</span>
+                    <span>Permesso / Richiesto</span>
+                </div>
+                <div class="legend-item">
+                    <span class="status status-no">✗</span>
+                    <span>Vietato</span>
+                </div>
+                <div class="legend-item">
+                    <span class="status status-partial">○</span>
+                    <span>Condizionato / Parziale</span>
+                </div>
+                <div class="legend-item">
+                    <span class="status status-na">N/A</span>
+                    <span>Non Applicabile</span>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">← Scorri orizzontalmente per vedere tutte le colonne →</div>
+
+            <div class="table-container">
+                <div class="table-scroll">
+                    <table id="mainTable">
+                        <thead>
+                            <tr>
+                                <th class="sortable">Editore</th>
+                                <th>AI Author</th>
+                                <th>Disclosure</th>
+                                <th class="sortable">Collocazione</th>
+                                <th>Esenzioni</th>
+                                <th>Immagini</th>
+                                <th>Peer Review</th>
+                                <th>Policy</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schede Editori -->
+        <section id="editori">
+            <div class="section-header">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                    </svg>
+                </div>
+                <h2>Schede Editori</h2>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="cards" title="Vista Schede">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                        </svg>
+                    </button>
+                    <button class="view-btn" data-view="list" title="Vista Lista">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Tutti</button>
+                <button class="filter-btn" data-filter="medical">Medico/Biomedico</button>
+                <button class="filter-btn" data-filter="tech">Tech/Engineering</button>
+                <button class="filter-btn" data-filter="general">Multidisciplinare</button>
+            </div>
+
+            <div class="publisher-cards" id="publisherCards">
+                <!-- Populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Disclaimer Templates -->
+        <section id="disclaimer">
+            <div class="section-header">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                    </svg>
+                </div>
+                <h2>Template Disclaimer Ufficiali</h2>
+            </div>
+
+            <p style="margin-bottom: 24px; color: var(--color-text-muted);">Solo 2 editori forniscono un template ufficiale di disclaimer nelle loro linee guida. Clicca "Copia" per copiare il testo.</p>
+
+            <div class="disclaimer-cards" id="disclaimerCards">
+                <!-- Populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Science AAAS Focus -->
+        <section id="science">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%);">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                    </svg>
+                </div>
+                <h2>Focus: Science (AAAS) - Guida Dettagliata</h2>
+            </div>
+
+            <p style="margin-bottom: 24px;">Science Journals ha la policy più articolata, con regole specifiche per ogni fase del processo di pubblicazione.</p>
+
+            <div class="table-container science-table">
+                <div class="table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Categoria</th>
+                                <th>Attività</th>
+                                <th>Permesso?</th>
+                                <th>Disclosure</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="3"><strong>Doing the Research</strong></td>
+                                <td>Scrittura codice</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Methods section</td>
+                            </tr>
+                            <tr>
+                                <td>Generazione/analisi dati</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Methods section</td>
+                            </tr>
+                            <tr>
+                                <td>Literature searches</td>
+                                <td class="allowed-yes">Sì</td>
+                                <td>Nessuna</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="7"><strong>Preparing the Manuscript</strong></td>
+                                <td>Editing/correzione linguistica</td>
+                                <td class="allowed-yes">Sì</td>
+                                <td>Nessuna</td>
+                            </tr>
+                            <tr>
+                                <td>Scrittura/drafting contenuto</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Acknowledgments</td>
+                            </tr>
+                            <tr>
+                                <td>Traduzione</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Acknowledgments</td>
+                            </tr>
+                            <tr>
+                                <td>Formatting dati</td>
+                                <td class="allowed-yes">Sì</td>
+                                <td>Nessuna</td>
+                            </tr>
+                            <tr>
+                                <td>Generazione immagini illustrative</td>
+                                <td class="allowed-no">No</td>
+                                <td>Eccezioni con editor</td>
+                            </tr>
+                            <tr>
+                                <td>Editing visualizzazioni dati</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Acknowledgments</td>
+                            </tr>
+                            <tr>
+                                <td>Formatting codice</td>
+                                <td class="allowed-yes">Sì</td>
+                                <td>Nessuna</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2"><strong>Reviewing</strong></td>
+                                <td>Inserire manoscritto in LLM</td>
+                                <td class="allowed-no">No</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td>Raffinare linguaggio review</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Nella review</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2"><strong>Responding to Reviews</strong></td>
+                                <td>Inserire review in LLM</td>
+                                <td class="allowed-no">No</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td>Raffinare linguaggio risposta</td>
+                                <td class="allowed-cond">Sì, con condizioni</td>
+                                <td>Nella risposta</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Links -->
+        <section id="links">
+            <div class="section-header">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+                    </svg>
+                </div>
+                <h2>Link alle Policy Ufficiali</h2>
+            </div>
+
+            <div class="links-grid" id="linksGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text">
+                Policy AI per Riviste Scientifiche © 2026 — Ultimo aggiornamento: Gennaio 2026
+            </div>
+            <div class="footer-links">
+                <a href="https://www.icmje.org/recommendations/" target="_blank">ICMJE</a>
+                <a href="https://publicationethics.org/cope-position-statements/ai-author" target="_blank">COPE</a>
+                <a href="https://www.thesify.ai/blog/ai-policies-academic-publishing-2025" target="_blank">Fonte: Thesify</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Data
+        const publishers = [
+            {
+                name: "Springer Nature",
+                abbr: "SN",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "Methods",
+                exemptions: "Copy editing",
+                images: false,
+                peerReview: false,
+                link: "https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500",
+                description: "AI non può essere autore. Disclosure obbligatoria per uso di LLM. Responsabilità umana totale.",
+                disclaimer: null,
+                note: "Nature, BMC e altre testate seguono questa policy centralizzata"
+            },
+            {
+                name: "Elsevier",
+                abbr: "ELS",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "AI Declaration (pre-Ref)",
+                exemptions: "Grammar check",
+                images: false,
+                peerReview: false,
+                link: "https://www.elsevier.com/about/policies-and-standards/the-use-of-generative-ai-and-ai-assisted-technologies-in-writing-for-elsevier",
+                description: "AI non può essere autore/co-autore. Disclosure obbligatoria con template dedicato.",
+                disclaimer: "During the preparation of this work the author(s) used [NAME TOOL/SERVICE] in order to [REASON]. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.",
+                note: "The Lancet ha policy più restrittiva"
+            },
+            {
+                name: "Wiley",
+                abbr: "WLY",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "Methods, Ack",
+                exemptions: "Grammar (racc.)",
+                images: false,
+                peerReview: false,
+                link: "https://authorservices.wiley.com/ethics-guidelines/index.html",
+                description: "AI non può essere autore. Disclosure trasparente e dettagliata. Verifica termini legali degli strumenti AI.",
+                disclaimer: null,
+                note: "Richiede verifica conflitti IP"
+            },
+            {
+                name: "Taylor & Francis",
+                abbr: "T&F",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "Methods, Ack",
+                exemptions: "Grammar check",
+                images: false,
+                peerReview: false,
+                link: "https://taylorandfrancis.com/our-policies/ai-policy/",
+                description: "AI non può essere autore. Disclosure obbligatoria. Per libri: approvazione preventiva dell'editor.",
+                disclaimer: null,
+                note: "Libri richiedono pre-approvazione"
+            },
+            {
+                name: "SAGE Publishing",
+                abbr: "SAGE",
+                category: "general",
+                authorship: false,
+                disclosure: "partial",
+                location: "In-text + References",
+                exemptions: "Assistive AI",
+                images: "partial",
+                peerReview: false,
+                link: "https://www.sagepub.com/journals/publication-ethics-policies/artificial-intelligence-policy",
+                description: "Distinzione tra AI Assistiva (no disclosure) e AI Generativa (disclosure + citazione obbligatoria).",
+                disclaimer: null,
+                note: "Unico con distinzione Assistive vs Generative"
+            },
+            {
+                name: "JAMA Network",
+                abbr: "JAMA",
+                category: "medical",
+                authorship: false,
+                disclosure: true,
+                location: "Methods, Ack",
+                exemptions: "Grammar check",
+                images: false,
+                peerReview: false,
+                link: "https://jamanetwork.com/pages/instructions-for-authors",
+                description: "Uso AI scoraggiato ma permesso con disclosure. AI non può essere autore.",
+                disclaimer: "The authors acknowledge using [Tool Name] ([Version], [Manufacturer]) for [purpose] in the preparation of this manuscript on [date]. The authors affirm that the original intent and meaning of the content remain unaltered during editing and that [Tool] had no involvement in shaping the intellectual content of this work. The authors assume full responsibility for upholding the integrity of the content presented in this manuscript.",
+                note: "Sistema automatico chiede disclosure"
+            },
+            {
+                name: "IEEE",
+                abbr: "IEEE",
+                category: "tech",
+                authorship: false,
+                disclosure: true,
+                location: "Acknowledgements",
+                exemptions: "Editing (racc.)",
+                images: "partial",
+                peerReview: false,
+                link: "https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/",
+                description: "Disclosure obbligatoria per contenuto AI (testo, figure, immagini, codice). AI non può essere autore.",
+                disclaimer: null,
+                note: "Escludere References da editing AI"
+            },
+            {
+                name: "ACM",
+                abbr: "ACM",
+                category: "tech",
+                authorship: false,
+                disclosure: true,
+                location: "Ack, Methods",
+                exemptions: "Minimo ling.",
+                images: "partial",
+                peerReview: false,
+                link: "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+                description: "Disclosure completa obbligatoria. AI non può essere autore. Guida estensiva su quando dichiarare.",
+                disclaimer: null,
+                note: "Open Access dal 2026"
+            },
+            {
+                name: "Oxford University Press",
+                abbr: "OUP",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "Methods, Ack",
+                exemptions: "Grammar check",
+                images: "partial",
+                peerReview: false,
+                link: "https://academic.oup.com/pages/for-authors/books/author-use-of-artificial-intelligence",
+                description: "AI non può essere autore. Disclosure obbligatoria. Focus su responsabilità umana.",
+                disclaimer: null,
+                note: "Ha accordi con aziende AI"
+            },
+            {
+                name: "PLOS",
+                abbr: "PLOS",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "Methods",
+                exemptions: "Minimo ling.",
+                images: "partial",
+                peerReview: false,
+                link: "https://journals.plos.org/plosone/s/ethical-publishing-practice",
+                description: "AI non può essere autore. Disclosure obbligatoria di qualsiasi uso significativo.",
+                disclaimer: null,
+                note: "Open Science"
+            },
+            {
+                name: "BMJ",
+                abbr: "BMJ",
+                category: "medical",
+                authorship: false,
+                disclosure: true,
+                location: "Methods, Ack",
+                exemptions: "Spelling/grammar",
+                images: false,
+                peerReview: false,
+                link: "https://www.bmj.com/about-bmj/resources-authors",
+                description: "AI non può essere autore. Disclosure dettagliata obbligatoria. Supervisione umana rigorosa.",
+                disclaimer: null,
+                note: "Focus clinico"
+            },
+            {
+                name: "Science (AAAS)",
+                abbr: "SCI",
+                category: "general",
+                authorship: false,
+                disclosure: true,
+                location: "Methods, Ack",
+                exemptions: "Editing, lit. search",
+                images: false,
+                peerReview: "partial",
+                link: "https://www.science.org/content/page/science-journals-editorial-policies",
+                description: "Policy dettagliata per categoria d'uso. AI non può essere autore. Permesso uso per scrittura con disclosure.",
+                disclaimer: null,
+                note: "Tabella dettagliata per categoria"
+            }
+        ];
+
+        // Render table
+        function renderTable(data) {
+            const tbody = document.getElementById('tableBody');
+            tbody.innerHTML = data.map(p => `
+                <tr data-category="${p.category}">
+                    <td>
+                        <div class="publisher-name">
+                            <div class="publisher-logo">${p.abbr}</div>
+                            ${p.name}
+                        </div>
+                    </td>
+                    <td><span class="status status-no">✗</span></td>
+                    <td><span class="status ${p.disclosure === 'partial' ? 'status-partial' : 'status-yes'}">${p.disclosure === 'partial' ? '○' : '✓'}</span></td>
+                    <td class="cell-text">${p.location}</td>
+                    <td class="cell-text">${p.exemptions}</td>
+                    <td><span class="status ${p.images === false ? 'status-no' : 'status-partial'}">${p.images === false ? '✗' : '○'}</span></td>
+                    <td><span class="status ${p.peerReview === false ? 'status-no' : 'status-partial'}">${p.peerReview === false ? '✗' : '○'}</span></td>
+                    <td>
+                        <a href="${p.link}" target="_blank" class="policy-link">
+                            Link
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </a>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Render publisher cards
+        function renderCards(data) {
+            const container = document.getElementById('publisherCards');
+            container.innerHTML = data.map(p => `
+                <div class="publisher-card" data-category="${p.category}">
+                    <div class="card-header">
+                        <div class="card-title">${p.name}</div>
+                        <div class="card-badges">
+                            <span class="card-badge">${p.category === 'medical' ? 'Medico' : p.category === 'tech' ? 'Tech' : 'Multi'}</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-section">
+                            <div class="card-section-title">Descrizione</div>
+                            <div class="card-section-content">${p.description}</div>
+                        </div>
+                        <div class="card-grid">
+                            <div class="card-stat">
+                                <div class="card-stat-icon">${p.images === false ? '🚫' : '⚠️'}</div>
+                                <div class="card-stat-label">Immagini AI</div>
+                            </div>
+                            <div class="card-stat">
+                                <div class="card-stat-icon">${p.peerReview === false ? '🔒' : '⚠️'}</div>
+                                <div class="card-stat-label">Peer Review</div>
+                            </div>
+                        </div>
+                        <div class="card-section">
+                            <div class="card-section-title">Collocazione Disclosure</div>
+                            <div class="card-section-content">${p.location}</div>
+                        </div>
+                        <div class="card-section">
+                            <div class="card-section-title">Esenzioni</div>
+                            <div class="card-section-content">${p.exemptions}</div>
+                        </div>
+                        ${p.note ? `<div class="card-section"><div class="card-section-title">Note</div><div class="card-section-content">${p.note}</div></div>` : ''}
+                    </div>
+                    <div class="card-footer">
+                        <a href="${p.link}" target="_blank" class="card-link">
+                            Vai alla Policy Ufficiale
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render disclaimers
+        function renderDisclaimers() {
+            const container = document.getElementById('disclaimerCards');
+            const withDisclaimers = publishers.filter(p => p.disclaimer);
+            
+            container.innerHTML = withDisclaimers.map(p => `
+                <div class="disclaimer-card">
+                    <div class="disclaimer-header">
+                        <span class="disclaimer-publisher">${p.name}</span>
+                        <a href="${p.link}" target="_blank" class="policy-link">
+                            Policy
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="disclaimer-body">
+                        <div class="disclaimer-text">
+                            <button class="copy-btn" onclick="copyDisclaimer(this, '${p.name}')">Copia</button>
+                            ${p.disclaimer}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render links
+        function renderLinks() {
+            const container = document.getElementById('linksGrid');
+            container.innerHTML = publishers.map(p => `
+                <a href="${p.link}" target="_blank" class="link-card">
+                    <div class="link-icon">${p.abbr}</div>
+                    <div class="link-content">
+                        <div class="link-title">${p.name}</div>
+                        <div class="link-url">${new URL(p.link).hostname}</div>
+                    </div>
+                    <svg class="link-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            `).join('');
+        }
+
+        // Copy disclaimer
+        function copyDisclaimer(btn, publisher) {
+            const p = publishers.find(x => x.name === publisher);
+            if (p && p.disclaimer) {
+                navigator.clipboard.writeText(p.disclaimer).then(() => {
+                    btn.textContent = 'Copiato!';
+                    btn.classList.add('copied');
+                    setTimeout(() => {
+                        btn.textContent = 'Copia';
+                        btn.classList.remove('copied');
+                    }, 2000);
+                });
+            }
+        }
+
+        // Filter buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.dataset.filter;
+                const filtered = filter === 'all' ? publishers : publishers.filter(p => p.category === filter);
+                renderCards(filtered);
+            });
+        });
+
+        // View toggle
+        document.querySelectorAll('.view-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                
+                const view = this.dataset.view;
+                const container = document.getElementById('publisherCards');
+                
+                if (view === 'list') {
+                    container.style.gridTemplateColumns = '1fr';
+                } else {
+                    container.style.gridTemplateColumns = 'repeat(auto-fill, minmax(380px, 1fr))';
+                }
+            });
+        });
+
+        // Nav active state
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Initialize
+        renderTable(publishers);
+        renderCards(publishers);
+        renderDisclaimers();
+        renderLinks();
+    </script>
+</body>
+</html>
